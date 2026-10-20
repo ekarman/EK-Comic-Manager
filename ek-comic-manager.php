@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       EK Comic Manager
  * Description:       Comic structure manager for Cascade.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            Ev Karman
  * License:           GPLv2 or later
  */
@@ -27,7 +27,7 @@ function ek_register_comic_post_type() {
             'all_items'     => 'All Comic Pages',
         ),
         'public'            => true,
-        'has_archive' => true,
+        'has_archive' => 'comics',
         'show_in_rest' => true,
         'rewrite' => array( 'slug' => 'comic/%chapter_title%'),
         'supports' => array( 'title', 'author', 'comments', 'thumbnail' )
